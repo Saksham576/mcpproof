@@ -148,7 +148,7 @@ Read [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md) and [docs/FACTS.md](docs/FACTS
 - [Facts and decision semantics](docs/FACTS.md)
 - [Design rationale](docs/THESIS.md) and [ADRs](docs/adr/)
 - [Review packet](docs/REVIEW_PACKET.md)
-- [Schemas](schemas/README.md)
+- [Schemas](schemas/)
 - [Field guide](https://auditscan.sh/guides/mcpproof.html)
 
 ## Contributing
