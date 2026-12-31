@@ -1,0 +1,39 @@
+name: Bug report
+description: Something is broken or behaving oddly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Something broke? Annoying. Tell us what you ran and what happened. A short report with a rough repro is plenty. No need to write a novel.
+
+        **Security issue?** Don't post it here. Use the private advisory link on the previous screen instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead? Include the command or JSON-RPC error if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: The smallest config, policy, or message sequence that shows it. A rough numbered list is fine; if it only happens sometimes, say so.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and setup
+      description: MCPProof version or commit, OS, and the MCP client if it matters.
+      placeholder: mcpproof 1.0.0, Windows 11, Claude Desktop
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, receipt, or anything else
+      description: Paste only what matters. Remove keys and personal data first.
+    validations:
+      required: false
