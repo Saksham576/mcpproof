@@ -22,5 +22,8 @@
   },
   "dependencies": {
     "@opencode/plugin": "2.6.7"
+  },
+  "overrides": {
+    "tar": "8.2.3"
   }
 }
